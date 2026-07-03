@@ -75,7 +75,7 @@ public class PurchasePage extends javax.swing.JPanel {
         searchText = new javax.swing.JTextField();
         jLabel10 = new javax.swing.JLabel();
 
-        jLabel1.setFont(new java.awt.Font("Impact", 0, 24)); // NOI18N
+        jLabel1.setFont(new java.awt.Font("Arial", 0, 24)); // NOI18N
         jLabel1.setText("PURCHASE");
 
         jPanel1.setBorder(javax.swing.BorderFactory.createTitledBorder("Purchase Product"));
@@ -245,7 +245,7 @@ public class PurchasePage extends javax.swing.JPanel {
         });
         jScrollPane1.setViewportView(purchaseTable);
 
-        refreshButton.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        refreshButton.setFont(new java.awt.Font("Arial", 1, 12)); // NOI18N
         refreshButton.setText("REFRESH");
         refreshButton.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {

@@ -137,7 +137,7 @@ public class Dashboard extends javax.swing.JFrame {
 
         menuPanel.setPreferredSize(new java.awt.Dimension(120, 26));
 
-        menuButton.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        menuButton.setFont(new java.awt.Font("Arial", 1, 14)); // NOI18N
         menuButton.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/inventory/UI/Icons/menu_icon_150667.png"))); // NOI18N
         menuButton.setText("MENU");
         menuButton.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
@@ -278,7 +278,7 @@ public class Dashboard extends javax.swing.JFrame {
 
         displayPanel.setLayout(new java.awt.CardLayout());
 
-        nameLabel.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        nameLabel.setFont(new java.awt.Font("Arial", 0, 12)); // NOI18N
         nameLabel.setIcon(new javax.swing.ImageIcon(getClass().getResource("/com/inventory/UI/Icons/user_icon_150670.png"))); // NOI18N
         nameLabel.setText("User: ");
         nameLabel.setVerticalAlignment(javax.swing.SwingConstants.TOP);

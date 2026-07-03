@@ -40,10 +40,10 @@ public class HomePage extends javax.swing.JPanel {
         welcomeLabel = new javax.swing.JLabel();
         jLabel1 = new javax.swing.JLabel();
 
-        welcomeLabel.setFont(new java.awt.Font("Impact", 0, 36)); // NOI18N
+        welcomeLabel.setFont(new java.awt.Font("Arial", 0, 36)); // NOI18N
         welcomeLabel.setText("Welcome");
 
-        jLabel1.setFont(new java.awt.Font("Impact", 0, 18)); // NOI18N
+        jLabel1.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
         jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabel1.setText("<html>Manage  your  inventory,  transactions  and  personnel,  all  in  one place.<br><br>Click  on  the  Menu  button  to  start.<html>");
 

@@ -38,7 +38,25 @@ public class ConnectionFactory {
         try {
             //Username and Password saved as configurable properties to allow changes without recompilation.
             prop = new Properties();
-            prop.loadFromXML(new FileInputStream("lib/DBCredentials.xml"));
+            java.io.InputStream is = null;
+            java.io.File file1 = new java.io.File("lib/DBCredentials.xml");
+            java.io.File file2 = new java.io.File("InventoryManagementSystem/lib/DBCredentials.xml");
+            if (file1.exists()) {
+                is = new FileInputStream(file1);
+            } else if (file2.exists()) {
+                is = new FileInputStream(file2);
+            } else {
+                is = ConnectionFactory.class.getResourceAsStream("/com/inventory/Database/DBCredentials.xml");
+                if (is == null) {
+                    is = ConnectionFactory.class.getResourceAsStream("/lib/DBCredentials.xml");
+                }
+            }
+            if (is != null) {
+                prop.loadFromXML(is);
+                is.close();
+            } else {
+                throw new java.io.FileNotFoundException("Could not locate DBCredentials.xml in filesystem or classpath.");
+            }
         } catch (IOException e) {
             e.printStackTrace();
         }

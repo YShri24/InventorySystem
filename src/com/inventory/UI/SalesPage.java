@@ -70,7 +70,7 @@ public class SalesPage extends javax.swing.JPanel {
         searchText = new javax.swing.JTextField();
         jLabel7 = new javax.swing.JLabel();
 
-        jLabel1.setFont(new java.awt.Font("Impact", 0, 24)); // NOI18N
+        jLabel1.setFont(new java.awt.Font("Arial", 0, 24)); // NOI18N
         jLabel1.setText("SALES");
 
         sellPanel.setBorder(javax.swing.BorderFactory.createTitledBorder("Sell Product"));
@@ -97,7 +97,7 @@ public class SalesPage extends javax.swing.JPanel {
             }
         });
 
-        sellButton.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        sellButton.setFont(new java.awt.Font("Arial", 1, 12)); // NOI18N
         sellButton.setText("SELL PRODUCT");
         sellButton.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         sellButton.addActionListener(new java.awt.event.ActionListener() {

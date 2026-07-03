@@ -6,7 +6,7 @@
 package com.inventory.UI;
 
 
-import com.formdev.flatlaf.intellijthemes.materialthemeuilite.FlatMaterialDarkerIJTheme;
+import com.formdev.flatlaf.FlatLightLaf;
 import com.inventory.DTO.UserDTO;
 import com.inventory.Database.ConnectionFactory;
 
@@ -60,10 +60,10 @@ public class LoginPage extends javax.swing.JFrame {
         setBounds(new java.awt.Rectangle(500, 100, 0, 0));
         setName("loginFrame"); // NOI18N
 
-        jLabel1.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        jLabel1.setFont(new java.awt.Font("Arial", 0, 14)); // NOI18N
         jLabel1.setText("Username:");
 
-        jLabel2.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        jLabel2.setFont(new java.awt.Font("Arial", 0, 14)); // NOI18N
         jLabel2.setText("Password:");
 
         passText.addActionListener(new java.awt.event.ActionListener() {
@@ -72,7 +72,7 @@ public class LoginPage extends javax.swing.JFrame {
             }
         });
 
-        jLabel3.setFont(new java.awt.Font("Poor Richard", 1, 24)); // NOI18N
+        jLabel3.setFont(new java.awt.Font("Arial", 1, 24)); // NOI18N
         jLabel3.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabel3.setText("STORE  INVENTORY");
 
@@ -199,8 +199,9 @@ public class LoginPage extends javax.swing.JFrame {
     public static void main(String[] args) {
         // setting UI theme and LookAndFeel of the application
         try {
-            javax.swing.UIManager.setLookAndFeel(new FlatMaterialDarkerIJTheme());
-            } catch (UnsupportedLookAndFeelException ex) {
+            javax.swing.UIManager.put("defaultFont", new java.awt.Font("Arial", java.awt.Font.PLAIN, 12));
+            javax.swing.UIManager.setLookAndFeel(new FlatLightLaf());
+        } catch (UnsupportedLookAndFeelException ex) {
             Logger.getLogger(LoginPage.class.getName()).log(Level.SEVERE, null, ex);
         } 
        

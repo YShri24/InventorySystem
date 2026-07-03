@@ -54,7 +54,7 @@ public class UsersPage extends javax.swing.JPanel {
         jScrollPane1 = new javax.swing.JScrollPane();
         userTable = new javax.swing.JTable();
 
-        jLabel1.setFont(new java.awt.Font("Impact", 0, 24)); // NOI18N
+        jLabel1.setFont(new java.awt.Font("Arial", 0, 24)); // NOI18N
         jLabel1.setText("USERS");
 
         entryPanel.setBorder(javax.swing.BorderFactory.createTitledBorder("Enter User Details"));

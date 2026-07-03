@@ -42,7 +42,7 @@ public class CurrentStockPage extends javax.swing.JPanel {
         stockTable = new javax.swing.JTable();
         refreshButton = new javax.swing.JButton();
 
-        jLabel1.setFont(new java.awt.Font("Impact", 0, 24)); // NOI18N
+        jLabel1.setFont(new java.awt.Font("Arial", 0, 24)); // NOI18N
         jLabel1.setText("CURRENT STOCK");
         jLabel1.setToolTipText("");
 
@@ -59,7 +59,7 @@ public class CurrentStockPage extends javax.swing.JPanel {
         ));
         jScrollPane1.setViewportView(stockTable);
 
-        refreshButton.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        refreshButton.setFont(new java.awt.Font("Arial", 1, 12)); // NOI18N
         refreshButton.setText("REFRESH");
         refreshButton.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
